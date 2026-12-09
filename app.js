@@ -143,3 +143,48 @@ async function loadRelease(url, parse, source) {
 
 loadRelease("release.json", websiteRelease, "website");
 loadRelease(`https://api.github.com/repos/${appRepository}/releases/latest`, sourceRelease, "source");
+
+// The Rust 1.0 preview is a separate prerelease asset, so it has its own
+// metadata file and never changes the stable installer links above.
+const rustVersionLabel = document.getElementById("rust-release-version");
+const rustSizeLabel = document.getElementById("rust-release-size");
+
+function rustPreviewRelease(release) {
+  parseReleaseVersion(release.version);
+  const base = `https://github.com/${websiteRepository}/releases/download/rust-v${release.version}/`;
+  const asset = `VaxirMusic-Rust-${release.version}.zip`;
+  if (!validAssetSize(release.size_bytes, 2 * 1024 ** 3) ||
+      typeof release.sha256 !== "string" || !/^[a-fA-F0-9]{64}$/.test(release.sha256) ||
+      release.download_url !== base + asset) {
+    throw new Error("Invalid Rust preview release");
+  }
+  return {
+    version: release.version,
+    size: release.size_bytes,
+    download: base + asset,
+    checksum: base + asset + ".sha256",
+  };
+}
+
+function displayRustRelease(release) {
+  document.querySelectorAll(".rust-download-link").forEach((link) => {
+    link.href = release.download;
+  });
+  document.querySelectorAll(".rust-checksum-link").forEach((link) => {
+    link.href = release.checksum;
+  });
+  rustVersionLabel.textContent = "Version " + release.version;
+  rustSizeLabel.textContent = (release.size / 1000000).toFixed(1) + " MB";
+}
+
+async function loadRustRelease() {
+  try {
+    const response = await fetch("rust-release.json", { cache: "no-cache" });
+    if (!response.ok) return;
+    displayRustRelease(rustPreviewRelease(await response.json()));
+  } catch {
+    // The checked-in HTML links remain available offline.
+  }
+}
+
+loadRustRelease();

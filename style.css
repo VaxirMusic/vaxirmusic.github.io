@@ -711,6 +711,97 @@ h1 > span {
   top: 2px;
   color: #c494e0;
 }
+.button-secondary {
+  color: var(--ink);
+  border: 1px solid #4a3d60;
+  background: #211b2b;
+}
+.button-secondary:hover {
+  transform: translateY(-3px);
+  border-color: #7d5aa8;
+  box-shadow: 0 10px 30px #0004;
+}
+.download-card-rust {
+  margin-top: 18px;
+  min-height: 0;
+  padding: 38px 44px;
+  grid-template-columns: minmax(0, 1.6fr) auto;
+  align-items: center;
+  background: #191621;
+  border-color: #3b3349;
+}
+.download-card-rust h2 {
+  margin-top: 12px;
+  font-size: 28px;
+  max-width: none;
+}
+.download-card-rust .download-copy > p:not(.release-meta) {
+  max-width: 660px;
+  margin: 12px 0 20px;
+}
+.preview-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 11px;
+  border: 1px solid #ad7bf655;
+  border-radius: 999px;
+  color: #eadcff;
+  background: #ad7bf61f;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.preview-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ad7bf6;
+}
+.rust-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.rust-actions .button {
+  min-height: 46px;
+  padding: 11px 18px;
+  font-size: 12px;
+}
+.rust-actions .checksum-link {
+  font-size: 10px;
+}
+.rust-art {
+  min-width: 170px;
+}
+.rust-badge {
+  display: grid;
+  place-content: center;
+  width: 150px;
+  height: 150px;
+  border: 1px solid #4a3d60;
+  border-radius: 26px;
+  background: #211b2b;
+  text-align: center;
+  transform: rotate(-4deg);
+}
+.rust-badge span {
+  color: #c9a8f5;
+  font-family: var(--heading);
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  line-height: 1.1;
+}
+.rust-badge small {
+  color: #8d829d;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
 .faq {
   padding: 95px 0 100px;
   max-width: 960px;
@@ -948,6 +1039,13 @@ html[lang="th"] .feature p {
   .download-copy > .button {
     white-space: nowrap;
   }
+  .download-card-rust {
+    grid-template-columns: 1fr;
+    padding: 33px;
+  }
+  .download-card-rust .rust-art {
+    display: none;
+  }
   .faq {
     padding-top: 75px;
   }
@@ -1102,6 +1200,7 @@ html[lang="th"] .feature p {
   }
   .download-card {
     grid-template-columns: 1fr;
+    min-height: 0;
     padding: 30px 24px;
     border-radius: 18px;
   }
@@ -1116,6 +1215,20 @@ html[lang="th"] .feature p {
     width: 100%;
     font-size: 12px;
     padding: 14px 12px;
+  }
+  .download-card-rust {
+    padding: 26px 22px;
+  }
+  .download-card-rust h2 {
+    font-size: 26px;
+  }
+  .rust-actions {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .rust-actions .button {
+    width: 100%;
   }
   .download-art {
     display: none;
