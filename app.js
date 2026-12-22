@@ -144,7 +144,7 @@ async function loadRelease(url, parse, source) {
 loadRelease("release.json", websiteRelease, "website");
 loadRelease(`https://api.github.com/repos/${appRepository}/releases/latest`, sourceRelease, "source");
 
-// The Rust 1.0 preview is a separate prerelease asset, so it has its own
+// The Rust edition is a separate prerelease asset, so it has its own
 // metadata file and never changes the stable installer links above.
 const rustVersionLabel = document.getElementById("rust-release-version");
 const rustSizeLabel = document.getElementById("rust-release-size");
