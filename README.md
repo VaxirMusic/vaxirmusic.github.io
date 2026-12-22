@@ -6,7 +6,7 @@ Static HTML, CSS, and JavaScript. English and Thai are available from the langua
 
 The HTML and `release.json` describe release **v1.1.11** in this public repository. Each release attaches `setup.exe` and `setup.sha256`. Update the HTML version, size, release date, and SHA-256 together with `release.json` when publishing a new fallback.
 
-The Rust + Slint edition is published separately as a prerelease asset (`rust-v1.1.0/VaxirMusic-Rust-1.1.0.zip`). Its button, card, `rust-release.json`, and static links are updated together when publishing a new Rust edition; it never changes the stable installer links.
+The Rust + Slint edition is published separately as a prerelease asset (`rust-v1.1.1/VaxirMusic-Rust-1.1.1.zip`). Its button, card, `rust-release.json`, and static links are updated together when publishing a new Rust edition; it never changes the stable installer links.
 
 Both `app.js` and the Windows app check the latest stable release of `VaxirMusic/vaxirmusic.github.io`. The application source repository is private and cannot provide unauthenticated updates. Website downloads and in-app updates use the same public release assets.
 
