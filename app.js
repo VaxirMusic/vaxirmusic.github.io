@@ -155,18 +155,30 @@ function rustPreviewRelease(release) {
   const asset = `VaxirMusic-Rust-${release.version}.zip`;
   if (!validAssetSize(release.size_bytes, 2 * 1024 ** 3) ||
       typeof release.sha256 !== "string" || !/^[a-fA-F0-9]{64}$/.test(release.sha256) ||
-      release.download_url !== base + asset) {
+      release.download_url !== base + asset ||
+      !validAssetSize(release.setup_size_bytes, 2 * 1024 ** 3) ||
+      typeof release.setup_sha256 !== "string" || !/^[a-fA-F0-9]{64}$/.test(release.setup_sha256) ||
+      release.setup_download_url !== base + "setup.exe") {
     throw new Error("Invalid Rust preview release");
   }
   return {
     version: release.version,
     size: release.size_bytes,
+    setupSize: release.setup_size_bytes,
     download: base + asset,
     checksum: base + asset + ".sha256",
+    setup: base + "setup.exe",
+    setupChecksum: base + "setup.sha256",
   };
 }
 
 function displayRustRelease(release) {
+  document.querySelectorAll(".rust-setup-link").forEach((link) => {
+    link.href = release.setup;
+  });
+  document.querySelectorAll(".rust-setup-checksum-link").forEach((link) => {
+    link.href = release.setupChecksum;
+  });
   document.querySelectorAll(".rust-download-link").forEach((link) => {
     link.href = release.download;
   });
@@ -174,7 +186,9 @@ function displayRustRelease(release) {
     link.href = release.checksum;
   });
   rustVersionLabel.textContent = "Version " + release.version;
-  rustSizeLabel.textContent = (release.size / 1000000).toFixed(1) + " MB";
+  rustSizeLabel.textContent =
+    "Installer " + (release.setupSize / 1000000).toFixed(1) + " MB · ZIP " +
+    (release.size / 1000000).toFixed(1) + " MB";
 }
 
 async function loadRustRelease() {

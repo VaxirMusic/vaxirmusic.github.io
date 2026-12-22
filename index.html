@@ -111,7 +111,7 @@
             >
             <a
               class="button button-secondary rust-download-link"
-              href="https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.1/VaxirMusic-Rust-1.1.1.zip"
+              href="https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.2/setup.exe"
               ><svg
                 viewBox="0 0 24 24"
                 fill="none"
@@ -515,19 +515,20 @@
               VaxirMusic, rebuilt in Rust.
             </h2>
             <p
-              data-en="The new Rust edition of VaxirMusic uses a native Slint interface for lower memory use and a faster library. It is a portable ZIP: extract it anywhere and run VaxirMusic.exe. No installer, no administrator permission, and it shares your settings, history, and favorites with the standard app."
-              data-th="VaxirMusic ฉบับ Rust ใหม่ใช้ส่วนติดต่อผู้ใช้ Slint แบบเนทีฟ ใช้หน่วยความจำน้อยลงและเปิดคลังเพลงได้เร็วขึ้น เป็นไฟล์ ZIP แบบพกพา แตกไฟล์แล้วเปิด VaxirMusic.exe ได้เลย ไม่ต้องติดตั้งหรือใช้สิทธิ์ผู้ดูแลระบบ และใช้การตั้งค่า ประวัติ และรายการโปรดร่วมกับฉบับปกติ"
+              data-en="The new Rust edition of VaxirMusic uses a native Slint interface for lower memory use and a faster library. Run setup.exe to install it with Start menu and desktop shortcuts, uninstall support, and in-app updates, or use the portable ZIP and run VaxirMusic.exe without installing. It shares your settings, history, and favorites with the standard app."
+              data-th="VaxirMusic ฉบับ Rust ใหม่ใช้ส่วนติดต่อผู้ใช้ Slint แบบเนทีฟ ใช้หน่วยความจำน้อยลงและเปิดคลังเพลงได้เร็วขึ้น รัน setup.exe เพื่อติดตั้งพร้อมทางลัดใน Start menu และเดสก์ท็อป รองรับการถอนการติดตั้งและอัปเดตในแอป หรือใช้ไฟล์ ZIP แบบพกพาแล้วเปิด VaxirMusic.exe ได้เลยโดยไม่ต้องติดตั้ง และใช้การตั้งค่า ประวัติ และรายการโปรดร่วมกับฉบับปกติ"
             >
               The new Rust edition of VaxirMusic uses a native Slint interface
-              for lower memory use and a faster library. It is a portable ZIP:
-              extract it anywhere and run VaxirMusic.exe. No installer, no
-              administrator permission, and it shares your settings, history,
-              and favorites with the standard app.
+              for lower memory use and a faster library. Run setup.exe to
+              install it with Start menu and desktop shortcuts, uninstall
+              support, and in-app updates, or use the portable ZIP and run
+              VaxirMusic.exe without installing. It shares your settings,
+              history, and favorites with the standard app.
             </p>
             <div class="rust-actions">
               <a
-                class="button button-secondary rust-download-link"
-                href="https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.1/VaxirMusic-Rust-1.1.1.zip"
+                class="button button-primary rust-setup-link"
+                href="https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.2/setup.exe"
                 ><svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -537,32 +538,56 @@
                 >
                   <path d="M12 3v12m-5-5 5 5 5-5M5 15v5h14v-5" /></svg
                 ><span
-                  data-en="Download Rust edition (ZIP)"
-                  data-th="ดาวน์โหลดฉบับ Rust (ZIP)"
-                  >Download Rust edition (ZIP)</span
-                ><span aria-hidden="true">↗</span></a
+                  data-en="Download installer (setup.exe)"
+                  data-th="ดาวน์โหลดตัวติดตั้ง (setup.exe)"
+                  >Download installer (setup.exe)</span
+                ></a
+              >
+              <a
+                class="button button-secondary rust-download-link"
+                href="https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.2/VaxirMusic-Rust-1.1.2.zip"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3v12m-5-5 5 5 5-5M5 15v5h14v-5" /></svg
+                ><span
+                  data-en="Portable ZIP"
+                  data-th="ไฟล์ ZIP แบบพกพา"
+                  >Portable ZIP</span
+                ></a
+              >
+              <a
+                class="checksum-link rust-setup-checksum-link"
+                href="https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.2/setup.sha256"
+                data-en="Setup SHA-256"
+                data-th="Setup SHA-256"
+                >Setup SHA-256</a
               >
               <a
                 class="checksum-link rust-checksum-link"
-                href="https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.1/VaxirMusic-Rust-1.1.1.zip.sha256"
-                data-en="Download SHA-256 checksum"
-                data-th="ดาวน์โหลด SHA-256 checksum"
-                >Download SHA-256 checksum</a
+                href="https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.2/VaxirMusic-Rust-1.1.2.zip.sha256"
+                data-en="ZIP SHA-256"
+                data-th="ZIP SHA-256"
+                >ZIP SHA-256</a
               >
             </div>
             <p class="release-meta">
-              <span id="rust-release-version">Version 1.1.1</span
-              ><span>·</span><span id="rust-release-size">113.6 MB</span
+              <span id="rust-release-version">Version 1.1.2</span
+              ><span>·</span><span id="rust-release-size">Installer 89.8 MB · ZIP 113.8 MB</span
               ><span>·</span
               ><span
-                data-en="Portable ZIP · Windows 10 / 11 (64-bit)"
-                data-th="ไฟล์ ZIP พกพา · Windows 10 / 11 (64 บิต)"
-                >Portable ZIP · Windows 10 / 11 (64-bit)</span
+                data-en="Installer + portable ZIP · Windows 10 / 11 (64-bit)"
+                data-th="ตัวติดตั้ง + ZIP แบบพกพา · Windows 10 / 11 (64 บิต)"
+                >Installer + portable ZIP · Windows 10 / 11 (64-bit)</span
               >
             </p>
           </div>
           <div class="download-art rust-art" aria-hidden="true">
-            <div class="rust-badge"><span>Rust</span><small>1.1.1</small></div>
+            <div class="rust-badge"><span>Rust</span><small>1.1.2</small></div>
           </div>
         </div>
       </section>
