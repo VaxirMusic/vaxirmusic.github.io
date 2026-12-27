@@ -721,7 +721,8 @@ h1 > span {
   border-color: #7d5aa8;
   box-shadow: 0 10px 30px #0004;
 }
-.download-card-rust {
+.download-card-rust,
+.download-card-android {
   margin-top: 18px;
   min-height: 0;
   padding: 38px 44px;
@@ -730,12 +731,14 @@ h1 > span {
   background: #191621;
   border-color: #3b3349;
 }
-.download-card-rust h2 {
+.download-card-rust h2,
+.download-card-android h2 {
   margin-top: 12px;
   font-size: 28px;
   max-width: none;
 }
-.download-card-rust .download-copy > p:not(.release-meta) {
+.download-card-rust .download-copy > p:not(.release-meta),
+.download-card-android .download-copy > p:not(.release-meta) {
   max-width: 660px;
   margin: 12px 0 20px;
 }
@@ -760,21 +763,25 @@ h1 > span {
   border-radius: 50%;
   background: #ad7bf6;
 }
-.rust-actions {
+.rust-actions,
+.android-actions {
   display: flex;
   align-items: center;
   gap: 18px;
   flex-wrap: wrap;
 }
-.rust-actions .button {
+.rust-actions .button,
+.android-actions .button {
   min-height: 46px;
   padding: 11px 18px;
   font-size: 12px;
 }
-.rust-actions .checksum-link {
+.rust-actions .checksum-link,
+.android-actions .checksum-link {
   font-size: 10px;
 }
-.rust-art {
+.rust-art,
+.android-art {
   min-width: 170px;
 }
 .rust-badge {
@@ -801,6 +808,46 @@ h1 > span {
   font-size: 10px;
   letter-spacing: 3px;
   text-transform: uppercase;
+}
+.android-badge {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  width: 150px;
+  height: 150px;
+  border: 1px solid #4a3d60;
+  border-radius: 26px;
+  background: #211b2b;
+  text-align: center;
+  transform: rotate(3deg);
+  box-shadow: 16px 18px 40px #0003;
+}
+.android-badge svg {
+  width: 30px;
+  height: 30px;
+  color: #b8e6c8;
+  margin-bottom: 7px;
+}
+.android-badge span {
+  color: #b8e6c8;
+  font-family: var(--heading);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+}
+.android-badge small {
+  color: #8d829d;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.download-card-android .preview-badge {
+  border-color: #7fe0a855;
+  background: #7fe0a81f;
+}
+.download-card-android .preview-badge::before {
+  background: #7fe0a8;
 }
 .faq {
   padding: 95px 0 100px;
@@ -1039,11 +1086,13 @@ html[lang="th"] .feature p {
   .download-copy > .button {
     white-space: nowrap;
   }
-  .download-card-rust {
+  .download-card-rust,
+  .download-card-android {
     grid-template-columns: 1fr;
     padding: 33px;
   }
-  .download-card-rust .rust-art {
+  .download-card-rust .rust-art,
+  .download-card-android .android-art {
     display: none;
   }
   .faq {
@@ -1216,18 +1265,22 @@ html[lang="th"] .feature p {
     font-size: 12px;
     padding: 14px 12px;
   }
-  .download-card-rust {
+  .download-card-rust,
+  .download-card-android {
     padding: 26px 22px;
   }
-  .download-card-rust h2 {
+  .download-card-rust h2,
+  .download-card-android h2 {
     font-size: 26px;
   }
-  .rust-actions {
+  .rust-actions,
+  .android-actions {
     align-items: stretch;
     flex-direction: column;
     gap: 12px;
   }
-  .rust-actions .button {
+  .rust-actions .button,
+  .android-actions .button {
     width: 100%;
   }
   .download-art {

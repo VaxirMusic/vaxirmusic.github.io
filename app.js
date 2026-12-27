@@ -202,3 +202,51 @@ async function loadRustRelease() {
 }
 
 loadRustRelease();
+
+// The Android app is published as its own prerelease with a single APK for
+// phones, tablets, and Android TV, so it has separate metadata and links too.
+const androidVersionLabel = document.getElementById("android-release-version");
+const androidSizeLabel = document.getElementById("android-release-size");
+
+function androidRelease(release) {
+  parseReleaseVersion(release.version);
+  const base = `https://github.com/${websiteRepository}/releases/download/android-v${release.version}/`;
+  const asset = `VaxirMusic-Android-${release.version}.apk`;
+  if (!validAssetSize(release.size_bytes, 512 * 1024 ** 2) ||
+      typeof release.sha256 !== "string" || !/^[a-fA-F0-9]{64}$/.test(release.sha256) ||
+      release.download_url !== base + asset) {
+    throw new Error("Invalid Android release");
+  }
+  return {
+    version: release.version,
+    size: release.size_bytes,
+    download: base + asset,
+    checksum: base + asset + ".sha256",
+  };
+}
+
+function displayAndroidRelease(release) {
+  document.querySelectorAll(".android-download-link").forEach((link) => {
+    link.href = release.download;
+  });
+  document.querySelectorAll(".android-tv-download-link").forEach((link) => {
+    link.href = release.download;
+  });
+  document.querySelectorAll(".android-checksum-link").forEach((link) => {
+    link.href = release.checksum;
+  });
+  androidVersionLabel.textContent = "Version " + release.version;
+  androidSizeLabel.textContent = (release.size / 1000000).toFixed(1) + " MB";
+}
+
+async function loadAndroidRelease() {
+  try {
+    const response = await fetch("android-release.json", { cache: "no-cache" });
+    if (!response.ok) return;
+    displayAndroidRelease(androidRelease(await response.json()));
+  } catch {
+    // The checked-in HTML links remain available offline.
+  }
+}
+
+loadAndroidRelease();
