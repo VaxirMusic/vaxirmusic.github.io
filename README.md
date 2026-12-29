@@ -8,7 +8,7 @@ The HTML and `release.json` describe release **v1.1.13** in this public reposito
 
 The Rust + Slint edition is published separately as a prerelease (`rust-v1.1.4`) with `setup.exe` (in-app updates), `VaxirMusic-Rust-1.1.4.zip` (portable), and their SHA-256 checksum files. Its buttons, card, `rust-release.json`, and static links are updated together when publishing a new Rust edition; it never changes the stable installer links.
 
-The Android app is published separately as a prerelease (`android-v1.0.1`) with `VaxirMusic-Android-1.0.1.apk` and its `.sha256` checksum. One APK supports Android phones, tablets, and Android TV (Android 7.0 or newer). Its Android and Android TV buttons, card, `android-release.json`, and static links are updated together when publishing a new Android build; it never changes the stable Windows installer links or the Rust prerelease.
+The Android app is published separately as a prerelease (`android-v1.0.1`) with `VaxirMusic-Android-1.0.1.apk` and its `.sha256` checksum. One APK supports Android phones and tablets (Android 7.0 or newer). Its Android button, card, `android-release.json`, and static links are updated together when publishing a new Android build; it never changes the stable Windows installer links or the Rust prerelease.
 
 Both `app.js` and the Windows app check the latest stable release of `VaxirMusic/vaxirmusic.github.io`. The application source repository is private and cannot provide unauthenticated updates. Website downloads and in-app updates use the same public release assets.
 

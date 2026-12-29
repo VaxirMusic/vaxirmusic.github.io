@@ -204,7 +204,7 @@ async function loadRustRelease() {
 loadRustRelease();
 
 // The Android app is published as its own prerelease with a single APK for
-// phones, tablets, and Android TV, so it has separate metadata and links too.
+// phones and tablets, so it has separate metadata and links too.
 const androidVersionLabel = document.getElementById("android-release-version");
 const androidSizeLabel = document.getElementById("android-release-size");
 
@@ -227,9 +227,6 @@ function androidRelease(release) {
 
 function displayAndroidRelease(release) {
   document.querySelectorAll(".android-download-link").forEach((link) => {
-    link.href = release.download;
-  });
-  document.querySelectorAll(".android-tv-download-link").forEach((link) => {
     link.href = release.download;
   });
   document.querySelectorAll(".android-checksum-link").forEach((link) => {
