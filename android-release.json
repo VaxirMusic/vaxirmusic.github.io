@@ -1,7 +1,7 @@
 {
-    "version": "1.0.2",
-    "released": "2026-12-29",
-    "size_bytes": 3446758,
-    "sha256": "dd6bd9a79feedbab929839dc978420f60a4ca8124ab3d3cf8738930c655ee4ff",
-    "download_url": "https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/android-v1.0.2/VaxirMusic-Android-1.0.2.apk"
+    "version": "1.0.3",
+    "released": "2026-12-30",
+    "size_bytes": 3463858,
+    "sha256": "0f9e9ac3876b825f9bd0373d4b1bb4f2f17a3116bb977d416690c43fd9865df9",
+    "download_url": "https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/android-v1.0.3/VaxirMusic-Android-1.0.3.apk"
 }
