@@ -1,10 +1,10 @@
 {
-    "version": "1.1.9",
-    "released": "2027-01-01",
-    "size_bytes": 121195107,
-    "sha256": "0b3f79aad89297b07a88f1634bb0ebcc968c977c2875e8b145e40ad17315af06",
-    "download_url": "https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.9/VaxirMusic-Rust-1.1.9.zip",
-    "setup_size_bytes": 97525760,
-    "setup_sha256": "e267ad3c5a2c8cfedceeb35b66727370ce7c0f340b1a2c2e674785b36e3094c7",
-    "setup_download_url": "https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.9/setup.exe"
+    "version": "1.1.10",
+    "released": "2027-01-02",
+    "size_bytes": 121294782,
+    "sha256": "f157b6f18cdf93997212baeda25ba145ea92ff7d993d336f748848bd79ea67d1",
+    "download_url": "https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.10/VaxirMusic-Rust-1.1.10.zip",
+    "setup_size_bytes": 97586176,
+    "setup_sha256": "d98d1e354cca6fb1c93974a5cb5bdf9ab58d7e52c42aa8780543db66ca567d8c",
+    "setup_download_url": "https://github.com/VaxirMusic/vaxirmusic.github.io/releases/download/rust-v1.1.10/setup.exe"
 }
