@@ -4,7 +4,7 @@ Official download page: https://vaxirmusic.github.io/
 
 Static HTML, CSS, and JavaScript. English and Thai are available from the language button. No build step is required. GitHub Pages publishes the root of `main`.
 
-The HTML and `release.json` describe release **v1.1.38** in this public repository. Each release attaches `setup.exe` and `setup.sha256`. Update the HTML version, size, release date, and SHA-256 together with `release.json` when publishing a new fallback.
+The HTML and `release.json` describe release **v1.1.39** in this public repository. Each release attaches `setup.exe` and `setup.sha256`. Update the HTML version, size, release date, and SHA-256 together with `release.json` when publishing a new fallback.
 
 The Rust + Slint edition is published separately as a prerelease (`rust-v1.1.8`) with `setup.exe` (in-app updates), `VaxirMusic-Rust-1.1.8.zip` (portable), and their SHA-256 checksum files. Its buttons, card, `rust-release.json`, and static links are updated together when publishing a new Rust edition; it never changes the stable installer links.
 
