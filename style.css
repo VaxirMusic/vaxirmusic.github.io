@@ -919,6 +919,11 @@ h1 > span {
   font-size: 9px;
   margin-top: 28px;
 }
+.footer-bottom a {
+  color: #bba1d0;
+  font-size: 11px;
+  text-decoration: underline;
+}
 .footer-bottom span:last-child {
   color: #756b81;
 }
