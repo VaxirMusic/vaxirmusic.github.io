@@ -1,7 +1,7 @@
 {
-    "version": "1.1.39",
+    "version": "1.1.40",
     "released": "2027-01-01",
-    "size_bytes": 90673664,
-    "sha256": "23dfe57b9f653307c123dd155acb3b436a5ea1890eb7a66c1234bdd06ee5d22e",
+    "size_bytes": 90686464,
+    "sha256": "3689e48d383746236d42782c38929ab4ebd0e49101f71e015de062e5fa9f634d",
     "download_url": "https://github.com/VaxirMusic/vaxirmusic.github.io/releases/latest/download/setup.exe"
 }
